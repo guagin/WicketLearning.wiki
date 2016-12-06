@@ -12,3 +12,4 @@ https://www.ibm.com/developerworks/cn/java/j-lo-springunitest/
 
 about the filter:
 https://dotblogs.com.tw/alantsai/2013/10/10/servlet-filter
+http://openhome.cc/Gossip/ServletJSP/FilterImplSetting.html
