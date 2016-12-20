@@ -21,3 +21,4 @@ https://github.com/JustinSDK/JavaSE6Tutorial/blob/master/docs/CH17.md
 https://github.com/JustinSDK/JavaSE6Tutorial
 https://puremonkey2010.blogspot.tw/2013/05/java-java-reflection-annotations.html
 http://openhome.cc/Gossip/JavaGossip-V2/CustomAnnotation.htm
+https://www.mkyong.com/spring/spring-collections-list-set-map-and-properties-example/
